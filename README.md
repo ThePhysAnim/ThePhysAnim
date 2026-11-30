@@ -1,4 +1,4 @@
-[![PhysAnim — Designed for Intuition](assets/physanim-banner.jpg)](https://www.physanim.com)
+[![PhysAnim — Designed for Intuition. A rotating radius traces a sine wave.](assets/physanim-science.png)](https://www.physanim.com)
 
 <img src="assets/physanim-logo.jpg" width="64" height="64" alt="PhysAnim Newton’s cradle emblem">
 
